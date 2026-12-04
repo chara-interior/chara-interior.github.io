@@ -12,9 +12,19 @@
   font-size: clamp(16px, 1.5vw, 20px);
 }
 
+.customer-hero .hero-media {
+  display: grid;
+  place-items: center;
+  min-height: 0;
+  padding: clamp(20px, 3.2vw, 56px);
+  background: #e9dfd4;
+}
+
 .customer-hero .hero-media img {
-  position: absolute;
-  inset: 0;
+  width: auto;
+  height: auto;
+  max-height: clamp(540px, calc(100svh - 160px), 790px);
+  object-fit: contain;
 }
 
 .customer-welcome,
@@ -109,6 +119,14 @@
 
 .welcome-photo { aspect-ratio: 5 / 4; }
 .welcome-photo img { object-position: center 62%; }
+.customer-split > .welcome-artwork {
+  width: min(100%, 465px);
+  justify-self: center;
+  aspect-ratio: auto;
+}
+.welcome-artwork img {
+  height: auto;
+}
 .portrait-photo { aspect-ratio: 5 / 6; max-width: 495px; width: 100%; }
 .portrait-photo img { object-position: center 30%; }
 .visit-photo { aspect-ratio: 4 / 5; }
@@ -246,8 +264,9 @@
 .customer-gallery figcaption { font: 400 clamp(22px, 2.15vw, 30px) / 1.2 var(--serif); }
 
 @media (max-width: 800px) {
-  .customer-hero .hero-copy { padding-block: 48px; }
-  .customer-hero .hero-media { min-height: 0; aspect-ratio: 5 / 4; }
+  .customer-hero .hero-copy { min-height: 0; padding-block: 48px; }
+  .customer-hero .hero-media { height: auto; max-height: none; }
+  .customer-hero .hero-media img { width: min(100%, 490px); max-height: none; }
   .customer-split, .customer-more { grid-template-columns: minmax(0, 1fr); }
   .customer-split-reverse > .customer-photo,
   .customer-split-reverse > .customer-prose { grid-area: auto; }
