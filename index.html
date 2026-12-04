@@ -5,17 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#eee4d9">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="description" content="CHARA interior gestaltet individuelle Räume mit Persönlichkeit. Interior Design, Home Styling und Einrichtungskonzepte von Charina Cramer.">
+  <meta name="description" content="Persönliche Wohnraumgestaltung in Landshut und Umgebung mit Charina Cramer von CHARA interior.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="de_DE">
   <meta property="og:title" content="CHARA interior – Räume mit Persönlichkeit">
-  <meta property="og:description" content="Individuelle Räume, die sich nach dir anfühlen. Entdecke Interior Design und Home Styling von CHARA interior.">
+  <meta property="og:description" content="Dein Zuhause. Dein neuer Anfang. Persönliche Wohnraumgestaltung in Landshut und Umgebung.">
   <meta property="og:image" content="assets/images/gallery-living.jpg">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; base-uri 'none'; form-action mailto:">
   <title>CHARA interior – Räume mit Persönlichkeit</title>
   <link rel="icon" href="assets/images/chara-monogram.svg" type="image/svg+xml">
   <link rel="preload" href="assets/images/gallery-living.jpg" as="image">
   <link rel="stylesheet" href="styles.css?v=20260927b">
+  <link rel="stylesheet" href="kundenfassung.css">
   <script src="app.js" defer></script>
 </head>
 <body>
@@ -37,7 +38,7 @@
       <nav class="desktop-nav" aria-label="Hauptnavigation">
         <a href="#ueber-mich">Über mich</a>
         <a href="#leistungen">Leistungen</a>
-        <a href="#arbeiten">Arbeiten</a>
+        <a href="#arbeiten">Meine Projekte</a>
         <a href="#kontakt" class="nav-contact">Kontakt <span aria-hidden="true">↗</span></a>
       </nav>
 
@@ -46,7 +47,7 @@
         <nav aria-label="Mobile Navigation">
           <a href="#ueber-mich">Über mich</a>
           <a href="#leistungen">Leistungen</a>
-          <a href="#arbeiten">Arbeiten</a>
+          <a href="#arbeiten">Meine Projekte</a>
           <a href="#kontakt">Kontakt</a>
         </nav>
       </details>
@@ -54,131 +55,226 @@
   </header>
 
   <main id="main">
-    <section id="start" class="hero" aria-labelledby="hero-title">
+    <section id="start" class="hero customer-hero" aria-labelledby="hero-title">
       <div class="hero-copy">
         <div class="hero-copy-inner">
-          <p class="eyebrow"><span class="eyebrow-line"></span> Interior Design &amp; Home Styling</p>
+          <p class="eyebrow"><span class="eyebrow-line"></span> Interior Design</p>
+          <p class="customer-hero-subtitle">Persönliche Wohnraumgestaltung</p>
           <h1 id="hero-title">Räume mit <em>Persönlichkeit.</em></h1>
-          <p class="hero-intro">Dein Zuhause darf mehr sein als schön. Gemeinsam gestalten wir Räume, die zu dir, deinem Leben und deinem Gefühl von Zuhause passen.</p>
-          <a class="text-link" href="#arbeiten">Arbeiten entdecken <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#willkommen">Mehr erfahren <span aria-hidden="true">↓</span></a>
         </div>
-        <p class="hero-bottom">CHARA interior <span aria-hidden="true">·</span> mit Liebe zum Detail</p>
       </div>
       <div class="hero-media">
-        <img src="assets/images/gallery-living.jpg" alt="Wohnbereich mit dunkler Akzentwand, Holzbalken und großen Fenstern" width="1080" height="1440" fetchpriority="high">
-        <span class="hero-media-label">Räume, in denen du ankommst.</span>
+        <img id="bild-1" src="assets/images/gallery-living.jpg" alt="Wohnbereich mit dunkler Akzentwand, Holzbalken und großen Fenstern" width="1080" height="1440" fetchpriority="high">
       </div>
     </section>
 
-    <section class="intro section-space" aria-labelledby="intro-title">
-      <div class="wrap intro-grid">
-        <p class="section-label">01 / Willkommen</p>
-        <div>
-          <h2 id="intro-title" class="display-heading">Ein Zuhause, das sich <em>nach dir anfühlt.</em></h2>
-          <p class="lead">Jeder Raum erzählt eine Geschichte. Ich helfe dir, deine eigene darin sichtbar zu machen – mit einem Gespür für Farben, Materialien und die Details, die den Unterschied machen.</p>
+    <section id="willkommen" class="customer-welcome section-space" aria-labelledby="welcome-title">
+      <div class="wrap">
+        <header class="customer-heading">
+          <p class="section-label">01 / Willkommen</p>
+          <h2 id="welcome-title" class="display-heading">Dein Zuhause. <em>Dein neuer Anfang.</em></h2>
+        </header>
+        <div class="customer-split">
+          <div class="customer-prose">
+            <p class="customer-lead">Manchmal verändert sich das Leben und plötzlich fühlt sich auch das eigene Zuhause nicht mehr richtig an.</p>
+            <ul>
+              <li>Vielleicht nach einer Trennung.</li>
+              <li>Vielleicht nach einem Verlust.</li>
+              <li>Vielleicht nach einem Umzug.</li>
+            </ul>
+            <p>Oder einfach, weil du schon lange das Gefühl hast: „Ich möchte etwas verändern. Ich weiß nur nicht, wo ich anfangen soll.“</p>
+            <p>Oder weil du dein Zuhause schöner und gemütlicher machen möchtest und dein Budget begrenzt ist.</p>
+          </div>
+          <figure class="customer-photo welcome-photo">
+            <img id="bild-2" src="assets/images/bild-02-leseecke.jpg" alt="Leseecke mit Ledersessel, gewebter Lampe und botanischer Tapete" width="1086" height="1448" loading="lazy" decoding="async">
+          </figure>
+        </div>
+
+        <div class="customer-split customer-split-reverse">
+          <div class="customer-prose">
+            <p class="customer-lead">Ich unterstütze dich dabei, deine Räume so zu verändern, dass sie wieder zu dir, deinem Leben und deinen Bedürfnissen passen.</p>
+            <ul>
+              <li>Ohne komplette Renovierung.</li>
+              <li>Ohne alles neu kaufen zu müssen.</li>
+              <li>Ohne riesiges Budget.</li>
+            </ul>
+            <p>Mit dem, was bereits da ist. Mit neuen Ideen, einem Farbkonzept, einer anderen Raumaufteilung und wenigen, aber gezielten Veränderungen.</p>
+          </div>
+          <figure class="customer-photo welcome-photo">
+            <img id="bild-3" src="assets/images/bild-03-eingang.jpg" alt="Goldgerahmter Spiegel mit Treppenreflexion über einer dunklen Konsole" width="1200" height="1600" loading="lazy" decoding="async">
+          </figure>
+        </div>
+        <div class="customer-invitation">
+          <a class="text-link" href="#kontakt">Lass uns gemeinsam schauen, was möglich ist <span aria-hidden="true">↗</span></a>
+          <p>CHARA interior – persönliche Wohnraumgestaltung in Landshut und Umgebung</p>
         </div>
       </div>
     </section>
 
-    <section id="ueber-mich" class="about section-space" aria-labelledby="about-title">
-      <div class="wrap about-grid">
-        <div class="about-image-wrap">
-          <img src="assets/images/charina-portrait.jpg" alt="Porträt von Charina Cramer, Inhaberin von CHARA interior" width="1080" height="1440" loading="lazy" decoding="async">
-          <span class="image-index">Die Person hinter CHARA</span>
-        </div>
-        <div class="about-copy">
+    <section id="ueber-mich" class="customer-about section-space" aria-labelledby="about-title">
+      <div class="wrap">
+        <header class="customer-heading">
           <p class="section-label">02 / Über mich</p>
-          <h2 id="about-title" class="display-heading">Hallo, ich bin <em>Charina.</em></h2>
-          <p>Mit CHARA interior verbinde ich meine Liebe zu schönen Räumen mit dem Wunsch, Menschen ein Zuhause zu gestalten, in dem sie sich wirklich wohlfühlen.</p>
-          <p>Ich glaube an Einrichtung, die nicht nur auf Bildern gut aussieht. Sie darf sich vertraut anfühlen, zu deinem Alltag passen und deine Persönlichkeit widerspiegeln.</p>
-          <a class="text-link" href="#kontakt">Lass uns kennenlernen <span aria-hidden="true">↗</span></a>
+          <h2 id="about-title" class="display-heading">Dein Zuhause. Deine Wünsche. <em>Meine Unterstützung.</em></h2>
+        </header>
+        <div class="customer-split customer-split-reverse">
+          <div class="customer-prose">
+            <p class="customer-lead">Hallo, ich bin Charina. Ich liebe es, Räume zu verändern, Altes neu zu entdecken und aus vorhandenen Dingen etwas Besonderes zu machen.</p>
+            <p>Ich bin keine Innenarchitektin und biete keine baulichen Planungen oder größeren Umbaumaßnahmen an. Mein Schwerpunkt liegt auf der persönlichen Wohnraumgestaltung und der Veränderung bestehender Räume.</p>
+            <p>Für mich muss nicht immer alles neu sein. Oft steckt gerade in den vorhandenen Möbeln und persönlichen Lieblingsstücken viel Potenzial.</p>
+          </div>
+          <figure class="customer-photo portrait-photo">
+            <img id="bild-4" src="assets/images/charina-portrait.jpg" alt="Porträt von Charina Cramer, Inhaberin von CHARA interior" width="1080" height="1440" loading="lazy" decoding="async">
+          </figure>
+        </div>
+
+        <div class="customer-examples">
+          <figure>
+            <figcaption>Vielleicht steht dein Sofa einfach nicht am richtigen Platz. Vielleicht braucht ein Raum eine andere Farbe.</figcaption>
+            <div class="customer-photo">
+              <img id="bild-5" src="assets/images/bild-05-farbideen.jpg" alt="Helles Sofa mit Farbmustern für die Wandgestaltung" width="1200" height="900" loading="lazy" decoding="async">
+            </div>
+            <small class="customer-image-note">KI-Illustration</small>
+          </figure>
+          <figure>
+            <figcaption>Vielleicht schlummert auf dem Dachboden ein alter Sessel, der genau das besondere Stück für dein Wohnzimmer sein könnte.</figcaption>
+            <div class="customer-photo">
+              <img id="bild-6" src="assets/images/bild-06-lieblingssessel.jpg" alt="Aufgearbeiteter Sessel mit schwarzem Holzrahmen und hellem Bezug" width="1200" height="1600" loading="lazy" decoding="async">
+            </div>
+          </figure>
+          <figure>
+            <figcaption>Vielleicht fehlt nur die richtige Dekoration.</figcaption>
+            <div class="customer-photo">
+              <img id="bild-7" src="assets/images/bild-07-dekoration.jpg" alt="Runder Holztisch mit Kerzen, einer Vase und kleinen Pflanzen" width="1086" height="1448" loading="lazy" decoding="async">
+            </div>
+          </figure>
+        </div>
+
+        <div class="customer-split customer-visit">
+          <div class="customer-prose">
+            <p class="customer-lead">Und genau dabei möchte ich dich unterstützen.</p>
+            <p>Ich komme zu dir nach Hause und wir sprechen darüber:</p>
+            <ul>
+              <li>Was stört dich?</li>
+              <li>Was möchtest du verändern?</li>
+              <li>Was kann bleiben?</li>
+              <li>Was kann anders angeordnet werden?</li>
+              <li>Was fehlt dem Raum?</li>
+              <li>Welche Farben würden funktionieren?</li>
+              <li>Was kannst du mit deinen vorhandenen Dingen machen?</li>
+            </ul>
+            <p class="customer-lead">Wenn du möchtest, legen wir sofort los.</p>
+            <ul>
+              <li>Wir stellen gemeinsam deinen Tisch oder dein Sofa um und schauen, wie sich das anfühlt.</li>
+              <li>Wir gehen auf Wunsch gemeinsam einkaufen, gerne auch auf den Flohmarkt.</li>
+              <li>Wir machen aus einem alten Lieblingsstück wieder etwas Besonderes.</li>
+            </ul>
+          </div>
+          <figure class="customer-photo visit-photo">
+            <img id="bild-8" src="assets/images/bild-08-lieblingsstueck.jpg" alt="Antike Holzkommode als Waschtisch in einem Bad mit dunklen Fliesen" width="899" height="1600" loading="lazy" decoding="async">
+          </figure>
+        </div>
+        <div class="customer-invitation">
+          <a class="text-link" href="#kontakt">Lass uns gemeinsam starten <span aria-hidden="true">↗</span></a>
+          <p>CHARA interior – persönliche Wohnraumgestaltung in Landshut und Umgebung</p>
         </div>
       </div>
     </section>
 
-    <section id="leistungen" class="services section-space" aria-labelledby="services-title">
+    <section id="leistungen" class="customer-services section-space" aria-labelledby="services-title">
       <div class="wrap">
-        <div class="section-topline">
+        <header class="customer-heading">
           <p class="section-label">03 / Leistungen</p>
-          <span>Individuell gedacht. Mit Gefühl gestaltet.</span>
+          <h2 id="services-title" class="display-heading">Dein Zuhause. Mein Blick. <em>Unsere Veränderung.</em></h2>
+        </header>
+        <div class="customer-offers">
+          <article class="customer-offer">
+            <figure class="customer-photo">
+              <img id="bild-9" src="assets/images/bild-09-wohngefuehl.jpg" alt="Sonniges Esszimmer in Salbeigrün mit hellen Möbeln und Holzboden" width="1200" height="1600" loading="lazy" decoding="async">
+            </figure>
+            <div class="customer-prose customer-offer-copy">
+              <h3>Der Wohlgefühl-Check</h3>
+              <p class="customer-offer-meta"><strong>149 €</strong><span>ca. 90 Minuten vor Ort</span></p>
+              <p>Für dich, wenn du etwas verändern möchtest, aber nicht weißt, wo du anfangen sollst.</p>
+              <p class="customer-list-label">Enthalten</p>
+              <ul>
+                <li>Gemeinsamer Blick auf einen Raum</li>
+                <li>Ideen für eine neue Möbelanordnung</li>
+                <li>Vorschläge für Farben, Textilien und Dekoration</li>
+                <li>Konkrete Tipps, was bleiben und was verändert werden sollte</li>
+              </ul>
+              <p class="customer-offer-goal"><strong>Ziel:</strong> Du gehst mit einem konkreten Plan und neuen Ideen aus unserem Termin.</p>
+            </div>
+          </article>
+          <article class="customer-offer customer-offer-main">
+            <figure class="customer-photo">
+              <img id="bild-10" src="assets/images/bild-10-neu-gestalten.jpg" alt="Neu gestaltete Flurkonsole mit ovalem Spiegel, zwei Hockern und dekorativer Beleuchtung" width="942" height="1600" loading="lazy" decoding="async">
+            </figure>
+            <div class="customer-prose customer-offer-copy">
+              <p class="section-label">Mein Hauptangebot</p>
+              <h3>Gemeinsam neu gestalten</h3>
+              <p class="customer-offer-meta"><strong>269 €</strong><span>ca. 3 Stunden vor Ort</span></p>
+              <p>Für dich, wenn du nicht nur Ideen, sondern direkt sichtbare Veränderungen möchtest.</p>
+              <p class="customer-list-label">Enthalten</p>
+              <ul>
+                <li>Gemeinsame Bestandsaufnahme</li>
+                <li>Kleinere Möbel umstellen und neu kombinieren</li>
+                <li>Dekoration und Accessoires neu arrangieren</li>
+                <li>Festlegen, ob und welche Möbel und Lieblingsstücke aufgearbeitet werden dürfen</li>
+                <li>Eine neue Wohnatmosphäre schaffen</li>
+              </ul>
+              <p class="customer-offer-goal"><strong>Ziel:</strong> Dein Raum sieht nach unserem Termin bereits anders aus.</p>
+            </div>
+          </article>
         </div>
-        <div class="services-heading-row">
-          <h2 id="services-title" class="display-heading">Alles beginnt mit <em>deinem Raum.</em></h2>
-          <p>Ob ein neuer Blick auf Bestehendes oder ein durchdachtes Konzept für dein Zuhause: Wir finden heraus, was du brauchst.</p>
+        <div class="customer-more">
+          <h3>Du möchtest mehr verändern?</h3>
+          <div class="customer-prose">
+            <p>Du möchtest mehrere Räume gestalten oder brauchst darüber hinaus Unterstützung? Auch das ist möglich. Wir finden eine individuelle Lösung.</p>
+            <p>Du entscheidest, wie viel Unterstützung du möchtest. Ich begleite dich bei der Veränderung.</p>
+          </div>
         </div>
-        <div class="service-list">
-          <article class="service-item">
-            <span class="service-number">01</span>
-            <div><h3>Interior Design</h3><p>Ein stimmiges Konzept für Räume, Farben, Materialien und Möbel – abgestimmt auf dich und dein Leben.</p></div>
-            <span class="service-arrow" aria-hidden="true">↗</span>
-          </article>
-          <article class="service-item">
-            <span class="service-number">02</span>
-            <div><h3>Home Styling</h3><p>Mit ausgewählten Details, neuen Kombinationen und einem frischen Blick bekommt dein Zuhause eine neue Wirkung.</p></div>
-            <span class="service-arrow" aria-hidden="true">↗</span>
-          </article>
-          <article class="service-item">
-            <span class="service-number">03</span>
-            <div><h3>Raum- &amp; Farbkonzepte</h3><p>Von der passenden Wandfarbe bis zur Einrichtung: Wir verbinden einzelne Ideen zu einem harmonischen Ganzen.</p></div>
-            <span class="service-arrow" aria-hidden="true">↗</span>
-          </article>
+        <div class="customer-invitation">
+          <a class="text-link" href="#kontakt">Lass uns gemeinsam deine Träume verwirklichen <span aria-hidden="true">↗</span></a>
+          <p>CHARA interior – persönliche Wohnraumgestaltung in Landshut und Umgebung</p>
         </div>
       </div>
     </section>
 
-    <section id="arbeiten" class="projects section-space" aria-labelledby="projects-title">
+    <section id="arbeiten" class="customer-projects section-space" aria-labelledby="projects-title">
       <div class="wrap">
-        <div class="section-topline"><p class="section-label">04 / Ausgewählte Arbeiten</p><span>Ein Einblick in meine Arbeit</span></div>
-        <div class="projects-heading-row">
-          <h2 id="projects-title" class="display-heading">Räume, die <em>etwas erzählen.</em></h2>
-          <p>Jedes Zuhause hat seinen eigenen Charakter. Hier siehst du, wie aus Ideen Atmosphäre wird.</p>
+        <header class="customer-heading">
+          <p class="section-label">04 / Meine Projekte</p>
+          <h2 id="projects-title" class="display-heading">Dein Zuhause. Neue Ideen. <em>Neue Räume.</em></h2>
+        </header>
+        <div class="customer-gallery">
+          <figure>
+            <div class="customer-photo"><img src="assets/images/projekt-salon.jpg" alt="Salon mit dunklen Sofas, Kamin und goldgerahmtem Spiegel" width="1200" height="1600" loading="lazy" decoding="async"></div>
+            <figcaption>Der Salon</figcaption>
+          </figure>
+          <figure>
+            <div class="customer-photo"><img src="assets/images/projekt-blaues-zimmer.jpg" alt="Schlafzimmer mit botanischer Tapete, dunklem Bett und senfgelben Kissen" width="1200" height="1600" loading="lazy" decoding="async"></div>
+            <figcaption>Das blaue Zimmer</figcaption>
+          </figure>
+          <figure>
+            <div class="customer-photo"><img src="assets/images/projekt-sissi.jpg" alt="Bad mit rosafarbener Wand, gerahmtem Spiegel und antiker Kommode" width="823" height="1463" loading="lazy" decoding="async"></div>
+            <figcaption>Bad im Sissi-Zimmer</figcaption>
+          </figure>
         </div>
-        <div class="project-grid">
-          <article class="project-card project-card-large">
-            <div class="project-image"><img src="assets/images/salon.jpg" alt="Eleganter Wohnraum mit Kamin, goldgerahmtem Spiegel und dunklen Sofas" width="1080" height="1440" loading="lazy" decoding="async"></div>
-            <div class="project-caption"><div><span>Interior Design</span><h3>Ein Raum mit Charakter</h3></div><span aria-hidden="true">01 / 03</span></div>
-          </article>
-          <article class="project-card project-card-small">
-            <div class="project-image"><img src="assets/images/styling-table.jpg" alt="Runder Holztisch mit Kerzen, Blumen und Kunstwerk an der Wand" width="1080" height="1440" loading="lazy" decoding="async"></div>
-            <div class="project-caption"><div><span>Home Styling</span><h3>Kleine Veränderung, große Wirkung</h3></div><span aria-hidden="true">02 / 03</span></div>
-          </article>
-          <article class="project-card project-card-wide">
-            <div class="project-image"><img src="assets/images/reading-corner.jpg" alt="Gemütliche Leseecke mit Ledersessel, großer Fensterfront und botanischer Tapete" width="1080" height="1440" loading="lazy" decoding="async"></div>
-            <div class="project-caption"><div><span>Einrichtung &amp; Details</span><h3>Ein Platz zum Ankommen</h3></div><span aria-hidden="true">03 / 03</span></div>
-          </article>
+        <div class="customer-invitation">
+          <a class="text-link" href="#kontakt">Lass uns gemeinsam dein Leben verändern <span aria-hidden="true">↗</span></a>
+          <p>CHARA interior – persönliche Wohnraumgestaltung in Landshut und Umgebung</p>
         </div>
       </div>
     </section>
 
-    <section class="philosophy section-space" aria-labelledby="philosophy-title">
-      <div class="wrap philosophy-inner">
-        <p class="section-label">05 / Meine Philosophie</p>
-        <h2 id="philosophy-title">„Ein Zuhause ist mehr als ein Ort. Es ist das Gefühl, <em>angekommen zu sein.</em>“</h2>
-        <p>Manchmal braucht es keine großen Veränderungen – nur die richtigen Ideen und einen Blick für das, was schon da ist.</p>
-        <span class="philosophy-signature">CHARA interior</span>
-      </div>
-    </section>
-
-    <section class="instagram section-space" aria-labelledby="instagram-title">
-      <div class="wrap instagram-grid">
-        <div class="instagram-copy">
-          <p class="section-label">06 / Inspiration</p>
-          <h2 id="instagram-title" class="display-heading">Mehr Einblicke <em>auf Instagram.</em></h2>
-          <p>Aktuelle Projekte, Details und Gedanken rund um Räume, die sich gut anfühlen.</p>
-          <a class="text-link" href="https://www.instagram.com/chara.interior/" target="_blank" rel="noopener noreferrer">@chara.interior ansehen <span aria-hidden="true">↗</span></a>
-        </div>
-        <div class="instagram-images" aria-hidden="true">
-          <img src="assets/images/styling-table.jpg" alt="" width="1080" height="1440" loading="lazy" decoding="async">
-          <img src="assets/images/reading-corner.jpg" alt="" width="1080" height="1440" loading="lazy" decoding="async">
-        </div>
-      </div>
-    </section>
 
     <section id="kontakt" class="contact section-space" aria-labelledby="contact-title">
       <div class="wrap contact-inner">
-        <p class="section-label">07 / Kontakt</p>
-        <h2 id="contact-title">Lass uns über <em>dein Zuhause</em> sprechen.</h2>
-        <p>Du hast eine Idee, eine Frage oder möchtest einfach herausfinden, was in deinen Räumen möglich ist? Ich freue mich auf deine Nachricht.</p>
+        <p class="section-label">05 / Kontakt</p>
+        <h2 id="contact-title">Dein Zuhause. <em>Neue Möglichkeiten.</em></h2>
+
         <div class="contact-actions">
           <form class="contact-form" action="mailto:info@chara-interior.de" method="post" enctype="text/plain" accept-charset="UTF-8">
             <h3>Schreib mir direkt</h3>
