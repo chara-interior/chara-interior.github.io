@@ -160,6 +160,7 @@ button, a, summary { -webkit-tap-highlight-color: transparent; }
 .contact-mail:hover { gap: 40px; }
 .contact-mail span { font-family: var(--sans); font-size: 22px; }
 .contact-social { margin-top: 42px; }
+.contact-social-note { max-width: 32ch; margin: 10px 0 0; }
 .contact-social a { display: inline-flex; align-items: center; gap: 14px; margin-top: 9px; border-bottom: 1px solid #d7c6b8; padding-bottom: 9px; font-family: var(--serif); font-size: 28px; text-decoration: none; }
 .contact-social a:hover { opacity: .7; }
 .contact-social a span { font-family: var(--sans); font-size: 20px; }
